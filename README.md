@@ -12,7 +12,7 @@
 
 **Respiro** (Portuguese for *a breather*) is a small Mac monitor that lives in the menu bar. It shows what is using your Mac and, when you ask, frees memory and disk space. You always see the list before anything you might miss is closed or removed.
 
-- **Light:** about 1 MB on disk and around 15 MB of RAM. Native AppKit, no embedded browser.
+- **Light:** about 1 MB on disk. It opens at around 15 MB of RAM and settles at around 30 MB once you have used the panel and menus. Native AppKit, no embedded browser.
 - **Private:** no account, no telemetry. The only connection it makes is asking GitHub for a new version, and you can turn that off.
 - **Careful:** it only sends requests that apps can refuse. It never force quits and never asks for your password.
 
@@ -172,7 +172,7 @@ The code and its comments are in Portuguese.
 | `src/idioma.rs`, `src/textos.tsv` | Translations |
 | `src/fotos.rs`, `docs/imagens.sh` | The pictures on this page, made with an invented Mac |
 
-Three choices keep it under 20 MB of RAM: no `NSPopover` (it alone takes the peak past 80 MB), no `drawRect` (macOS keeps three HDR copies of the panel) and symbols drawn ahead of time in `src/simbolos.bin`.
+Three choices keep memory low (about 30 MB in daily use, 34 MB at peak, measured with `footprint` on an 8 GB M1): no `NSPopover` (it alone takes the peak past 80 MB), no `drawRect` (macOS keeps three HDR copies of the panel) and symbols drawn ahead of time in `src/simbolos.bin`.
 
 Commands that change nothing, to see what Respiro sees:
 
