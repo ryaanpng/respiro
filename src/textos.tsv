@@ -1,0 +1,290 @@
+pt	en	es	fr	de	it
+Disco	Disk	Disco	Disque	Festplatte	Disco
+Rede	Network	Red	Réseau	Netzwerk	Rete
+Bateria	Battery	Batería	Batterie	Batterie	Batteria
+Memória no limite	Memory is full	Memoria al límite	Mémoire saturée	Speicher voll	Memoria al limite
+Memória apertada	Memory is tight	Memoria justa	Mémoire limitée	Speicher knapp	Memoria quasi piena
+Disco quase cheio	Disk almost full	Disco casi lleno	Disque presque plein	Festplatte fast voll	Disco quasi pieno
+Bateria acabando	Battery low	Batería baja	Batterie faible	Batterie schwach	Batteria scarica
+Usando muito swap	Heavy swap use	Mucho swap en uso	Beaucoup de swap	Viel Swap belegt	Molto swap in uso
+Tudo tranquilo	All good	Todo en orden	Tout va bien	Alles in Ordnung	Tutto a posto
+pico {}	peak {}	pico {}	pic {}	Spitze {}	picco {}
+sem registro	no data	sin registro	aucune donnée	keine Daten	nessun dato
+apertada	tight	justa	limitée	knapp	quasi piena
+no limite	at the limit	al límite	saturée	voll	al limite
+lendo {}, gravando {}	reading {}, writing {}	leyendo {}, escribiendo {}	lecture {}, écriture {}	Lesen {}, Schreiben {}	lettura {}, scrittura {}
+recebendo {}, enviando {}	receiving {}, sending {}	recibiendo {}, enviando {}	réception {}, envoi {}	Empfang {}, Senden {}	ricezione {}, invio {}
+de {} em uso	of {} in use	de {} en uso	sur {} utilisés	von {} belegt	su {} in uso
+Normal	Normal	Normal	Normale	Normal	Normale
+Alta	High	Alta	Élevée	Hoch	Alta
+No limite	Critical	Al límite	Critique	Kritisch	Al limite
+Pressão	Pressure	Presión	Pression	Druck	Pressione
+Swap no disco	Swap on disk	Swap en disco	Swap disque	Swap	Swap su disco
+Troca agora	Swapping now	Swap ahora	Échange actuel	Auslagerung	Scambio ora
+Sistema	System	Sistema	Système	System	Sistema
+Comprimida	Compressed	Comprimida	Compressée	Komprimiert	Compressa
+Cache	Cached	Caché	Cache	Cache	Cache
+Livre	Free	Libre	Libre	Frei	Libera
+Quem mais usa memória	Top memory use	Quién usa más memoria	Qui utilise la mémoire	Größter Speicherbedarf	Chi usa più memoria
+inclui o swap	includes swap	incluye el swap	swap inclus	inkl. Swap	incluso lo swap
+medindo	measuring	midiendo	mesure	misst	misuro
+do processador	of the processor	del procesador	du processeur	Prozessorlast	del processore
+Apps {}%  ·  Sistema {}%	Apps {}%  ·  System {}%	Apps {}%  ·  Sistema {}%	Apps {}%  ·  Système {}%	Apps {}%  ·  System {}%	App {}%  ·  Sistema {}%
+Temperatura	Temperature	Temperatura	Température	Temperatur	Temperatura
+Não tem	None	No tiene	Aucun	Keiner	Assente
+Parada	Off	Parado	Arrêté	Aus	Ferma
+Ventoinha	Fan	Ventilador	Ventilateur	Lüfter	Ventola
+Ligado há	Uptime	Encendido hace	Allumé depuis	Laufzeit	Acceso da
+{} núcleos econômicos	{} efficiency cores	{} núcleos de eficiencia	{} cœurs économes	{} Effizienzkerne	{} core efficienti
+{} núcleos de desempenho	{} performance cores	{} núcleos de rendimiento	{} cœurs performants	{} Leistungskerne	{} core performanti
+{} núcleos	{} cores	{} núcleos	{} cœurs	{} Kerne	{} core
+Quem mais usa o processador	Top processor use	Quién usa más el procesador	Qui utilise le processeur	Größte Prozessorlast	Chi usa più il processore
+parte do total	share of total	parte del total	part du total	Anteil am Ganzen	quota del totale
+o macOS não informou o uso da GPU	macOS did not report GPU use	macOS no informó el uso de la GPU	macOS n’indique pas l’usage du GPU	macOS meldet keine GPU-Last	macOS non indica l’uso della GPU
+da placa de vídeo	of the graphics chip	de la gráfica	du processeur graphique	Grafiklast	della grafica
+Memória	Memory	Memoria	Mémoire	Speicher	Memoria
+Desenho	Rendering	Dibujo	Rendu	Rendering	Disegno
+Geometria	Geometry	Geometría	Géométrie	Geometrie	Geometria
+Quem mais usa a GPU	Top GPU use	Quién usa más la GPU	Qui utilise le GPU	Größte GPU-Last	Chi usa più la GPU
+média de 2 s	2 s average	media de 2 s	moyenne sur 2 s	Schnitt über 2 s	media di 2 s
+Pouco espaço	Low on space	Poco espacio	Peu d’espace	Wenig Platz	Poco spazio
+Quase cheio	Almost full	Casi lleno	Presque plein	Fast voll	Quasi pieno
+livres de {}	free of {}	libres de {}	libres sur {}	frei von {}	liberi su {}
+Lendo	Reading	Leyendo	Lecture	Lesen	Lettura
+Gravando	Writing	Escribiendo	Écriture	Schreiben	Scrittura
+Total gravado	Total written	Total escrito	Total écrit	Geschrieben	Totale scritto
+Arquivos e apps	Files and apps	Archivos y apps	Fichiers et apps	Dateien und Apps	File e app
+Caches	Caches	Cachés	Caches	Caches	Cache
+Maiores caches	Largest caches	Cachés más grandes	Plus gros caches	Größte Caches	Cache più grandi
+sem os da Apple	excluding Apple’s	sin los de Apple	sans ceux d’Apple	ohne die von Apple	escluse quelle Apple
+Medindo as pastas de cache…	Measuring cache folders…	Midiendo las carpetas de caché…	Mesure des dossiers de cache…	Cache-Ordner werden gemessen…	Misuro le cartelle cache…
+Nenhuma pasta de cache encontrada.	No cache folders found.	No hay carpetas de caché.	Aucun dossier de cache.	Keine Cache-Ordner gefunden.	Nessuna cartella cache trovata.
+recebendo	receiving	recibiendo	en réception	Empfang	in ricezione
+{} enviando	{} sending	{} enviando	{} en envoi	{} Senden	{} in invio
+Total recebido	Total received	Total recibido	Total reçu	Empfangen	Ricevuti
+Total enviado	Total sent	Total enviado	Total envoyé	Gesendet	Inviati
+Sem rede	No network	Sin red	Hors ligne	Kein Netz	Nessuna rete
+Endereço local	Local address	Dirección local	Adresse locale	Lokale Adresse	Indirizzo locale
+Quem mais usa a rede	Top network use	Quién usa más la red	Qui utilise le réseau	Größte Netzwerklast	Chi usa più la rete
+recebendo + enviando	received + sent	recibido + enviado	reçu + envoyé	Empfang + Senden	ricevuti + inviati
+Gastando {}	Using {}	Gastando {}	Consomme {}	Verbraucht {}	Consuma {}
+dura mais {}	{} left	quedan {}	encore {}	noch {}	ancora {}
+calculando o tempo	estimating time	calculando el tiempo	calcul du temps	Zeit wird berechnet	calcolo del tempo
+cheia em {}	full in {}	llena en {}	pleine dans {}	voll in {}	carica in {}
+carregando	charging	cargando	en charge	lädt	in carica
+cheia, na tomada	full, plugged in	llena, enchufada	pleine, sur secteur	voll, am Netzteil	carica, collegata
+na tomada	plugged in	enchufada	sur secteur	am Netzteil	collegata
+Na tomada	Plugged in	Enchufado	Sur secteur	Am Netzteil	Collegato
+Saúde	Health	Estado	État	Zustand	Stato
+Ciclos	Cycles	Ciclos	Cycles	Zyklen	Cicli
+Quem mais gastou bateria	Top battery use	Quién gastó más batería	Qui a vidé la batterie	Größter Verbrauch	Chi ha usato più batteria
+desde que cada app abriu	since each app opened	desde que se abrió cada app	depuis l’ouverture	seit Start der App	dall’apertura
+Medindo…	Measuring…	Midiendo…	Mesure…	Wird gemessen…	Misuro…
+Ninguém usando agora.	Nobody is using it now.	Nadie lo usa ahora.	Personne ne l’utilise.	Gerade keine Nutzung.	Nessuno lo sta usando.
+{} (páginas)	{} (pages)	{} (páginas)	{} (pages)	{} (Seiten)	{} (pagine)
+1 dia	1 day	1 día	1 jour	1 Tag	1 giorno
+{} dias	{} days	{} días	{} jours	{} Tg.	{} giorni
+{} d {} h	{} d {} h	{} d {} h	{} j {} h	{} Tg. {} h	{} g {} h
+1 hora	1 hour	1 hora	1 heure	1 Std.	1 ora
+{} horas	{} hours	{} horas	{} heures	{} Std.	{} ore
+Sessões do Claude paradas	Idle Claude sessions	Sesiones de Claude paradas	Sessions Claude inactives	Inaktive Claude-Sitzungen	Sessioni Claude ferme
+a conversa fica salva	the chat stays saved	la conversación se guarda	la conversation est gardée	Chat bleibt gespeichert	la chat resta salvata
+Apps abertos	Open apps	Apps abiertas	Apps ouvertes	Offene Apps	App aperte
+a escolha fica guardada	your choice is remembered	se recuerda la elección	votre choix est mémorisé	Auswahl wird gemerkt	la scelta viene ricordata
+Dá para aliviar mais	You can free more	Se puede liberar más	Libérer davantage	Noch mehr möglich	Puoi liberare di più
+você escolhe	you choose	tú eliges	à vous de choisir	du entscheidest	scegli tu
+Dá para refazer	Can be rebuilt	Se puede rehacer	Peut être recréé	Wiederherstellbar	Si può rifare
+voltam com npm install ou um build	back with npm install or a build	vuelven con npm install o un build	via npm install ou un build	per npm install oder Build	tornano con npm install o un build
+Vídeos grandes	Large videos	Vídeos grandes	Grosses vidéos	Große Videos	Video grandi
+não voltam sozinhos, confira antes	they won’t come back, check first	no vuelven solos, revisa antes	irremplaçables, vérifiez avant	nicht ersetzbar, erst prüfen	non tornano, controlla prima
+Downloads antigos	Old downloads	Descargas antiguas	Anciens téléchargements	Alte Downloads	Download vecchi
+há mais de 30 dias	over 30 days old	de hace más de 30 días	plus de 30 jours	älter als 30 Tage	oltre 30 giorni fa
+Em uso agora	In use now	En uso ahora	En cours d’utilisation	Gerade in Gebrauch	In uso ora
+feche o projeto para poder tirar	close the project to remove it	cierra el proyecto para quitarlo	fermez le projet d’abord	Projekt zuerst schließen	chiudi prima il progetto
+baixam de novo quando precisar	downloaded again when needed	se descargan si hacen falta	retéléchargés au besoin	werden bei Bedarf neu geladen	riscaricate quando servono
+feche o app para poder limpar	close the app to clean it	cierra la app para limpiarla	fermez l’app d’abord	App zuerst schließen	chiudi prima l’app
+Lixeira	Trash	Papelera	Corbeille	Papierkorb	Cestino
+não dá para desfazer	cannot be undone	no se puede deshacer	irréversible	nicht umkehrbar	non si può annullare
+Nenhum servidor nem app esquecido para fechar.	No forgotten server or app to close.	Ningún servidor ni app olvidada que cerrar.	Aucun serveur ni app oublié à fermer.	Keine vergessenen Server oder Apps.	Nessun server o app dimenticata da chiudere.
+O espaço volta quando você esvaziar a Lixeira.	The space returns when you empty the Trash.	El espacio vuelve al vaciar la Papelera.	L’espace revient en vidant la Corbeille.	Der Platz wird frei, wenn du den Papierkorb leerst.	Lo spazio torna quando svuoti il Cestino.
+Fecha os marcados e segura o Mac acordado.	Closes the checked apps and keeps the Mac awake.	Cierra las marcadas y mantiene el Mac despierto.	Ferme les apps cochées et garde le Mac éveillé.	Schließt die markierten Apps, hält den Mac wach.	Chiude le app scelte e tiene sveglio il Mac.
+Quando o render terminar, abre tudo de volta.	When the render ends, everything reopens.	Al terminar el render, vuelve a abrirlo todo.	À la fin du rendu, tout est rouvert.	Nach dem Rendern öffnet sich alles wieder.	A render finito, riapre tutto.
+O navegador volta com as abas; janela anônima se perde.	Browsers return with their tabs, except private ones.	El navegador vuelve con sus pestañas, salvo privadas.	Le navigateur retrouve ses onglets, sauf privés.	Browser kommen mit Tabs zurück, außer privaten.	Il browser torna con le schede, tranne le private.
+{}, porta {}	{}, port {}	{}, puerto {}	{}, port {}	{}, Port {}	{}, porta {}
+Aliviando a RAM	Freeing RAM	Liberando RAM	Libération de la RAM	RAM wird freigegeben	Libero la RAM
+Liberando disco	Freeing disk space	Liberando disco	Libération du disque	Platz wird geschaffen	Libero il disco
+Pastas grandes	Large folders	Carpetas grandes	Gros dossiers	Große Ordner	Cartelle grandi
+Modo render	Render mode	Modo render	Mode rendu	Render-Modus	Modo render
+na Lixeira	in the Trash	en la Papelera	dans la Corbeille	im Papierkorb	nel Cestino
+liberados	freed	liberados	libérés	freigegeben	liberati
+Nada esquecido	Nothing forgotten	Nada olvidado	Rien d’oublié	Nichts vergessen	Niente di dimenticato
+que dá para tirar daqui	can be moved out	que se pueden quitar	à déplacer	können hier weg	da spostare
+Nada grande	Nothing large	Nada grande	Rien de gros	Nichts Großes	Niente di grande
+nos projetos nem em Downloads	in projects or Downloads	en proyectos ni en Descargas	dans vos projets	in Projekten und Downloads	nei progetti o in Download
+dá para liberar agora	can be freed now	se pueden liberar ya	à libérer maintenant	jetzt freigebbar	liberabili ora
+Só a Lixeira	Only the Trash	Solo la Papelera	Seulement la Corbeille	Nur der Papierkorb	Solo il Cestino
+Nada para limpar	Nothing to clean	Nada que limpiar	Rien à nettoyer	Nichts zu löschen	Niente da pulire
+1 item	1 item	1 elemento	1 élément	1 Objekt	1 elemento
+{} itens	{} items	{} elementos	{} éléments	{} Objekte	{} elementi
+Apagar {}?	Delete {}?	¿Borrar {}?	Supprimer {} ?	{} löschen?	Eliminare {}?
+Mover {} para a Lixeira?	Move {} to the Trash?	¿Mover {} a la Papelera?	Mettre {} à la Corbeille ?	{} in den Papierkorb?	Spostare {} nel Cestino?
+Fechar {}?	Close {}?	¿Cerrar {}?	Fermer {} ?	{} schließen?	Chiudere {}?
+1 sessão do Claude	1 Claude session	1 sesión de Claude	1 session Claude	1 Claude-Sitzung	1 sessione Claude
+{} sessões do Claude	{} Claude sessions	{} sesiones de Claude	{} sessions Claude	{} Claude-Sitzungen	{} sessioni Claude
+As conversas ficam salvas. Para voltar a uma, rode claude --resume na pasta do projeto.	Chats stay saved. To return to one, run claude --resume in the project folder.	Las conversaciones se guardan. Para volver a una, ejecuta claude --resume en la carpeta del proyecto.	Les conversations sont gardées. Pour en reprendre une, lancez claude --resume dans le dossier du projet.	Chats bleiben gespeichert. Zum Fortsetzen claude --resume im Projektordner ausführen.	Le chat restano salvate. Per riprenderne una, esegui claude --resume nella cartella del progetto.
+Fecha e abre de novo com as mesmas abas. Janela anônima e texto não enviado se perdem.	Closes and reopens with the same tabs. Private windows and unsent text are lost.	Se cierra y vuelve a abrirse con las mismas pestañas. Las ventanas privadas y el texto sin enviar se pierden.	Se ferme et se rouvre avec les mêmes onglets. Fenêtres privées et texte non envoyé sont perdus.	Schließt und öffnet sich mit denselben Tabs. Private Fenster und nicht gesendeter Text gehen verloren.	Si chiude e si riapre con le stesse schede. Finestre private e testo non inviato vanno persi.
+Se algum agente estiver usando uma aba dele agora, o trabalho para.	If an agent is using one of its tabs right now, that work stops.	Si un agente está usando una de sus pestañas, ese trabajo se detiene.	Si un agent utilise un de ses onglets, son travail s’arrête.	Nutzt gerade ein Agent einen Tab, bricht dessen Arbeit ab.	Se un agente sta usando una sua scheda, il lavoro si ferma.
+A página local sai do ar até você ligar o servidor de novo.	The local page goes offline until you start the server again.	La página local deja de funcionar hasta que vuelvas a iniciar el servidor.	La page locale est hors ligne jusqu’au prochain démarrage du serveur.	Die lokale Seite ist offline, bis du den Server neu startest.	La pagina locale resta offline finché non riavvii il server.
+São cópias que os programas baixam de novo sozinhos. O próximo uso pode demorar mais.	These are copies that apps download again by themselves. The next use may be slower.	Son copias que los programas vuelven a descargar solos. El próximo uso puede tardar más.	Ce sont des copies que les programmes retéléchargent. La prochaine utilisation peut être plus lente.	Das sind Kopien, die Programme selbst neu laden. Die nächste Nutzung kann länger dauern.	Sono copie che i programmi riscaricano da soli. Il prossimo uso può essere più lento.
+Para voltar a mexer no projeto, rode de novo a instalação ou o build. Leva alguns minutos.	To work on the project again, rerun the install or the build. It takes a few minutes.	Para volver al proyecto, repite la instalación o el build. Tarda unos minutos.	Pour reprendre le projet, relancez l’installation ou le build. Cela prend quelques minutes.	Um am Projekt weiterzuarbeiten, Installation oder Build neu starten. Das dauert ein paar Minuten.	Per tornare al progetto, riesegui l’installazione o il build. Servono alcuni minuti.
+Confira se já publicou ou guardou em outro lugar. Isso não se refaz com um comando.	Check that you published it or kept a copy. No command can bring it back.	Comprueba que ya lo publicaste o guardaste en otro sitio. Ningún comando lo recupera.	Vérifiez que vous l’avez publié ou copié ailleurs. Aucune commande ne le recrée.	Prüfe, ob du es veröffentlicht oder gesichert hast. Kein Befehl stellt es wieder her.	Controlla di averlo pubblicato o salvato altrove. Nessun comando può rifarlo.
+Baixados há mais de 30 dias. Se for um instalador, dá para baixar de novo.	Downloaded over 30 days ago. Installers can be downloaded again.	Descargados hace más de 30 días. Un instalador se puede volver a descargar.	Téléchargés il y a plus de 30 jours. Un installateur peut être retéléchargé.	Vor über 30 Tagen geladen. Installationsdateien lassen sich neu laden.	Scaricati oltre 30 giorni fa. Un installer si può riscaricare.
+Ocupam {}	They take up {}	Ocupan {}	Ils occupent {}	Belegen {}	Occupano {}
+Nada é apagado agora: dá para tirar da Lixeira, e o espaço só volta quando você a esvaziar.	Nothing is deleted now: you can restore it from the Trash, and the space returns once you empty it.	No se borra nada ahora: puedes sacarlo de la Papelera, y el espacio vuelve al vaciarla.	Rien n’est supprimé : vous pouvez le reprendre dans la Corbeille, et l’espace revient en la vidant.	Noch wird nichts gelöscht: Es liegt im Papierkorb, und der Platz wird erst beim Leeren frei.	Non si elimina nulla ora: puoi recuperarlo dal Cestino, e lo spazio torna quando lo svuoti.
+Os arquivos somem de vez. O macOS pode pedir permissão para o Respiro usar o Finder.	The files are gone for good. macOS may ask to let Respiro use the Finder.	Los archivos desaparecen del todo. macOS puede pedir permiso para que Respiro use el Finder.	Les fichiers disparaissent définitivement. macOS peut demander l’accès au Finder pour Respiro.	Die Dateien sind endgültig weg. macOS fragt eventuell, ob Respiro den Finder nutzen darf.	I file spariscono per sempre. macOS può chiedere di permettere a Respiro di usare il Finder.
+Volta para o disco: {}	Returned to the disk: {}	Vuelve al disco: {}	Rendus au disque : {}	Zurück auf die Festplatte: {}	Torna al disco: {}
+Conta só o que não é dividido com outros arquivos.	Counts only what is not shared with other files.	Cuenta solo lo que no se comparte con otros archivos.	Compte seulement ce qui n’est pas partagé avec d’autres fichiers.	Zählt nur, was nicht mit anderen Dateien geteilt wird.	Conta solo ciò che non è condiviso con altri file.
+Servidores	Servers	Servidores	Serveurs	Server	Server
+Procurando portas abertas…	Looking for open ports…	Buscando puertos abiertos…	Recherche de ports ouverts…	Offene Ports werden gesucht…	Cerco porte aperte…
+Nenhum servidor	No servers	Ningún servidor	Aucun serveur	Keine Server	Nessun server
+Quando um projeto estiver no ar neste Mac, ele aparece aqui com a porta, o tempo ligado e a memória.	When a project is running on this Mac, it shows up here with its port, uptime and memory.	Cuando un proyecto esté activo en este Mac, aparecerá aquí con su puerto, tiempo y memoria.	Quand un projet tourne sur ce Mac, il apparaît ici avec son port, sa durée et sa mémoire.	Läuft ein Projekt auf diesem Mac, erscheint es hier mit Port, Laufzeit und Speicher.	Quando un progetto è attivo su questo Mac, appare qui con porta, durata e memoria.
+1 servidor	1 server	1 servidor	1 serveur	1 Server	1 server
+{} servidores	{} servers	{} servidores	{} serveurs	{} Server	{} server
+usando {}	using {}	usando {}	utilisent {}	belegen {}	usano {}
+encerrando…	quitting…	cerrando…	arrêt…	wird beendet…	in chiusura…
+{}, há {}	{}, up for {}	{}, hace {}	{}, depuis {}	{}, seit {}	{}, da {}
+, em uso agora	, in use now	, en uso ahora	, utilisé	, in Gebrauch	, in uso ora
+porta {}	port {}	puerto {}	port {}	Port {}	porta {}
+ligado há {}	on for {}	activo hace {}	actif depuis {}	aktiv seit {}	attivo da {}
+Abrindo os apps de volta…	Reopening the apps…	Abriendo las apps de nuevo…	Réouverture des apps…	Apps werden wieder geöffnet…	Riapro le app…
+Rodando: {}	Running: {}	En marcha: {}	En cours : {}	Läuft: {}	In corso: {}
+Render parado. Sem volta em 2 min, abro tudo.	Render stopped. Reopening in 2 min if it stays idle.	El render paró. Si no sigue en 2 min, lo abro todo.	Rendu arrêté. Sans reprise en 2 min, tout rouvre.	Render gestoppt. Nach 2 min öffnet alles wieder.	Render fermo. Se non riparte in 2 min, riapro tutto.
+Esperando o render começar.	Waiting for the render to start.	Esperando a que empiece el render.	En attente du début du rendu.	Warten auf den Render-Start.	In attesa che inizi il render.
+O Mac fica acordado até o fim; a tela pode apagar.	The Mac stays awake until the end; the screen may turn off.	El Mac sigue despierto hasta el final; la pantalla puede apagarse.	Le Mac reste éveillé jusqu’à la fin ; l’écran peut s’éteindre.	Der Mac bleibt wach, der Bildschirm darf ausgehen.	Il Mac resta sveglio fino alla fine; lo schermo può spegnersi.
+Nenhum app foi fechado	No app was closed	No se cerró ninguna app	Aucune app fermée	Keine App geschlossen	Nessuna app chiusa
+Voltam no fim	Reopening at the end	Vuelven al final	Rouvertes à la fin	Kommen am Ende zurück	Tornano alla fine
+{} usa {}.	{} is using {}.	{} usa {}.	{} utilise {}.	{} belegt {}.	{} usa {}.
+Aliviar RAM	Free up RAM	Liberar RAM	Libérer la RAM	RAM freigeben	Libera RAM
+Liberar disco	Free up disk	Liberar disco	Libérer le disque	Platz schaffen	Libera disco
+Monitor de Atividade	Activity Monitor	Monitor de Actividad	Moniteur d’activité	Aktivitätsanzeige	Monitoraggio Attività
+Copiar endereço	Copy address	Copiar dirección	Copier l’adresse	Adresse kopieren	Copia indirizzo
+Ajustes de Rede	Network settings	Ajustes de red	Réglages réseau	Netzwerk	Impostazioni rete
+Manter acordado	Keep awake	Mantener activo	Garder éveillé	Wach halten	Tieni sveglio
+Ajustes de Bateria	Battery settings	Ajustes de batería	Réglages batterie	Batterie	Impostazioni batteria
+Mostrar na barra	Show in the menu bar	Mostrar en la barra	Afficher dans la barre	In der Menüleiste zeigen	Mostra nella barra
+Manter o Mac acordado	Keep the Mac awake	Mantener el Mac despierto	Garder le Mac éveillé	Mac wach halten	Tieni sveglio il Mac
+Abrir com o Mac	Open at login	Abrir al iniciar sesión	Ouvrir à la connexion	Bei Anmeldung öffnen	Apri al login
+Avisos (liberar nos Ajustes)	Notifications (allow in Settings)	Avisos (permitir en Ajustes)	Notifications (autoriser dans Réglages)	Mitteilungen (in Einstellungen erlauben)	Notifiche (consenti in Impostazioni)
+Avisos	Notifications	Avisos	Notifications	Mitteilungen	Notifiche
+Armazenamento do Mac	Mac storage	Almacenamiento del Mac	Stockage du Mac	Mac-Speicherplatz	Spazio del Mac
+Abrir Monitor de Atividade	Open Activity Monitor	Abrir Monitor de Actividad	Ouvrir Moniteur d’activité	Aktivitätsanzeige öffnen	Apri Monitoraggio Attività
+Sair do Respiro	Quit Respiro	Salir de Respiro	Quitter Respiro	Respiro beenden	Esci da Respiro
+Trocar entre 5 minutos e 24 horas	Switch between 5 minutes and 24 hours	Cambiar entre 5 minutos y 24 horas	Basculer entre 5 minutes et 24 heures	Zwischen 5 Minuten und 24 Stunden wechseln	Passa da 5 minuti a 24 ore
+Clique para trocar entre 5 minutos e 24 horas	Click to switch between 5 minutes and 24 hours	Haz clic para cambiar entre 5 minutos y 24 horas	Cliquez pour basculer entre 5 minutes et 24 heures	Klicken, um zwischen 5 Minuten und 24 Stunden zu wechseln	Fai clic per passare da 5 minuti a 24 ore
+Ajustes	Settings	Ajustes	Réglages	Einstellungen	Impostazioni
+Servidores abertos (⌘7)	Running servers (⌘7)	Servidores abiertos (⌘7)	Serveurs actifs (⌘7)	Laufende Server (⌘7)	Server attivi (⌘7)
+Modo render (⌘8)	Render mode (⌘8)	Modo render (⌘8)	Mode rendu (⌘8)	Render-Modus (⌘8)	Modo render (⌘8)
+Ajustes (⌘,)	Settings (⌘,)	Ajustes (⌘,)	Réglages (⌘,)	Einstellungen (⌘,)	Impostazioni (⌘,)
+Copiado	Copied	Copiado	Copié	Kopiert	Copiato
+Mostrar no Finder	Show in Finder	Mostrar en el Finder	Afficher dans le Finder	Im Finder zeigen	Mostra nel Finder
+Trazer para a frente	Bring to front	Traer al frente	Mettre au premier plan	In den Vordergrund	Porta in primo piano
+Encerrar {}	Quit {}	Cerrar {}	Quitter {}	{} beenden	Chiudi {}
+Encerrar o processo {}	End process {}	Terminar el proceso {}	Arrêter le processus {}	Prozess {} beenden	Termina il processo {}
+Abrir no navegador	Open in browser	Abrir en el navegador	Ouvrir dans le navigateur	Im Browser öffnen	Apri nel browser
+Mostrar a pasta no Finder	Show folder in Finder	Mostrar la carpeta en el Finder	Afficher le dossier dans le Finder	Ordner im Finder zeigen	Mostra la cartella nel Finder
+Vendo os apps abertos…	Checking open apps…	Mirando las apps abiertas…	Lecture des apps ouvertes…	Offene Apps werden gelesen…	Controllo le app aperte…
+Render pronto em {}	Render finished in {}	Render listo en {}	Rendu terminé en {}	Render fertig nach {}	Render finito in {}
+Modo render desligado	Render mode turned off	Modo render desactivado	Mode rendu désactivé	Render-Modus beendet	Modo render disattivato
+Nenhum render começou em 30 minutos.	No render started within 30 minutes.	Ningún render empezó en 30 minutos.	Aucun rendu en 30 minutes.	Kein Render in 30 Minuten gestartet.	Nessun render iniziato in 30 minuti.
+O Mac já pode dormir.	The Mac can sleep now.	El Mac ya puede dormir.	Le Mac peut se mettre en veille.	Der Mac darf wieder schlafen.	Il Mac può andare in stop.
+Abrindo {} de volta.	Reopening {}.	Abriendo {} de nuevo.	Réouverture de {}.	{} wird wieder geöffnet.	Riapro {}.
+Abrindo de volta {} e {}.	Reopening {} and {}.	Abriendo de nuevo {} y {}.	Réouverture de {} et {}.	{} und {} werden wieder geöffnet.	Riapro {} e {}.
+Um app não abriu de volta	An app did not reopen	Una app no volvió a abrirse	Une app ne s’est pas rouverte	Eine App ging nicht wieder auf	Un’app non si è riaperta
+Abra você mesmo: {}.	Open it yourself: {}.	Ábrela tú: {}.	Ouvrez-la vous-même : {}.	Bitte selbst öffnen: {}.	Aprila tu: {}.
+Um processo	A process	Un proceso	Un processus	Ein Prozess	Un processo
+Ocupa um núcleo inteiro há 10 minutos. Se não for de propósito, encerre pelo Respiro.	It has used a full core for 10 minutes. If that is not on purpose, quit it from Respiro.	Ocupa un núcleo entero desde hace 10 minutos. Si no es a propósito, ciérralo desde Respiro.	Occupe un cœur entier depuis 10 minutes. Si ce n’est pas voulu, quittez-le depuis Respiro.	Belegt seit 10 Minuten einen ganzen Kern. Falls ungewollt, in Respiro beenden.	Occupa un intero core da 10 minuti. Se non è voluto, chiudilo da Respiro.
+{} não larga o processador	{} is hogging the processor	{} no suelta el procesador	{} monopolise le processeur	{} blockiert den Prozessor	{} non molla il processore
+Clique para aliviar.	Click to free some up.	Haz clic para liberar.	Cliquez pour en libérer.	Klicken, um Platz zu schaffen.	Fai clic per liberarla.
+Só {} livres no disco	Only {} left on disk	Solo quedan {} en el disco	Plus que {} sur le disque	Nur noch {} auf der Festplatte	Solo {} liberi sul disco
+Clique para ver o que dá para limpar.	Click to see what can be cleaned.	Haz clic para ver qué se puede limpiar.	Cliquez pour voir quoi nettoyer.	Klicken, um Löschbares zu sehen.	Fai clic per vedere cosa pulire.
+Hora de ligar na tomada.	Time to plug in.	Es hora de enchufarlo.	Il est temps de brancher le Mac.	Zeit fürs Netzteil.	È ora di collegarlo.
+Quem mais gasta agora: {}.	Using the most now: {}.	Lo que más gasta ahora: {}.	Le plus gourmand : {}.	Größter Verbraucher: {}.	Chi consuma di più ora: {}.
+Bateria em {}%	Battery at {}%	Batería al {}%	Batterie à {} %	Batterie bei {} %	Batteria al {}%
+Procurando o que está parado…	Looking for what is idle…	Buscando lo que está parado…	Recherche de ce qui est inactif…	Inaktives wird gesucht…	Cerco ciò che è fermo…
+Medindo o que dá para limpar…	Measuring what can be cleaned…	Midiendo lo que se puede limpiar…	Mesure de ce qui peut être nettoyé…	Löschbares wird gemessen…	Misuro cosa si può pulire…
+Medindo projetos e Downloads, uns segundos…	Measuring projects and Downloads, a few seconds…	Midiendo proyectos y Descargas, unos segundos…	Mesure des projets, quelques secondes…	Projekte und Downloads werden gemessen…	Misuro progetti e Download, qualche secondo…
+Fechando e medindo o que saiu…	Closing and measuring what was freed…	Cerrando y midiendo lo liberado…	Fermeture et mesure du gain…	Wird geschlossen und gemessen…	Chiudo e misuro quanto si è liberato…
+Apagando e medindo o que voltou…	Deleting and measuring what came back…	Borrando y midiendo lo recuperado…	Suppression et mesure du gain…	Wird gelöscht und gemessen…	Elimino e misuro lo spazio tornato…
+Mandando para a Lixeira…	Moving to the Trash…	Moviendo a la Papelera…	Déplacement vers la Corbeille…	Wird in den Papierkorb gelegt…	Sposto nel Cestino…
+Fechando os apps escolhidos…	Closing the chosen apps…	Cerrando las apps elegidas…	Fermeture des apps choisies…	Gewählte Apps werden geschlossen…	Chiudo le app scelte…
+Voltar	Back	Volver	Retour	Zurück	Indietro
+Terminar e reabrir	End and reopen	Terminar y reabrir	Terminer et rouvrir	Beenden und öffnen	Termina e riapri
+Terminar	End	Terminar	Terminer	Beenden	Termina
+Acordado	Awake	Despierto	Éveillé	Wach	Sveglio
+Apagar agora	Delete now	Borrar ahora	Supprimer	Jetzt löschen	Elimina ora
+Mover para a Lixeira	Move to Trash	Mover a la Papelera	Mettre à la Corbeille	In den Papierkorb	Sposta nel Cestino
+Fechar agora	Close now	Cerrar ahora	Fermer	Jetzt schließen	Chiudi ora
+Cancelar	Cancel	Cancelar	Annuler	Abbrechen	Annulla
+Só segurar acordado	Just keep awake	Solo mantener despierto	Garder éveillé	Nur wach halten	Solo tieni sveglio
+Fechar {} e começar	Close {} and start	Cerrar {} y empezar	Fermer {} et démarrer	{} schließen und starten	Chiudi {} e inizia
+Pronto	Done	Listo	Terminé	Fertig	Fatto
+Escolha acima	Choose above	Elige arriba	Choisissez ci-dessus	Oben auswählen	Scegli sopra
+Limpar{}	Clean{}	Limpiar{}	Nettoyer{}	Löschen:{}	Pulisci{}
+Mover{}	Move{}	Mover{}	Déplacer{}	Verschieben:{}	Sposta{}
+Fechar até{}	Free up to{}	Liberar hasta{}	Libérer jusqu’à{}	Bis zu{} freigeben	Libera fino a{}
+Os avisos do Respiro funcionam	Respiro notifications work	Los avisos de Respiro funcionan	Les notifications de Respiro marchent	Respiro-Mitteilungen funktionieren	Le notifiche di Respiro funzionano
+Este é só um teste.	This is only a test.	Esto es solo una prueba.	Ceci est un simple test.	Das ist nur ein Test.	Questa è solo una prova.
+Servidor Python	Python server	Servidor Python	Serveur Python	Python-Server	Server Python
+{}, fechar e reabrir	{}, close and reopen	{}, cerrar y reabrir	{}, fermer et rouvrir	{}, schließen und öffnen	{}, chiudi e riapri
+sem janela	no window	sin ventana	sans fenêtre	ohne Fenster	senza finestra
+Sessão sem nome	Unnamed session	Sesión sin nombre	Session sans nom	Sitzung ohne Namen	Sessione senza nome
+{} voltou a trabalhar e ficou aberta.	{} is working again and was left open.	{} volvió a trabajar y sigue abierta.	{} travaille à nouveau et reste ouverte.	{} arbeitet wieder und bleibt offen.	{} ha ripreso a lavorare e resta aperta.
+{} não aceitou o pedido.	{} did not accept the request.	{} no aceptó la petición.	{} a refusé la demande.	{} hat die Anfrage abgelehnt.	{} non ha accettato la richiesta.
+{} segue aberto; veja se ele pergunta algo.	{} is still open; check if it is asking something.	{} sigue abierto; mira si pregunta algo.	{} est encore ouvert ; il pose peut-être une question.	{} ist noch offen; vielleicht fragt es etwas.	{} è ancora aperto; forse chiede qualcosa.
+O {} não reabriu. Abra e use Histórico, Restaurar.	{} did not reopen. Open it and use History, Restore.	{} no se reabrió. Ábrelo y usa Historial, Restaurar.	{} ne s’est pas rouvert. Utilisez Historique, Restaurer.	{} ging nicht auf. Öffnen und Verlauf nutzen.	{} non si è riaperto. Aprilo e usa Cronologia.
+Chrome sem janela	Headless Chrome	Chrome sin ventana	Chrome sans fenêtre	Chrome ohne Fenster	Chrome senza finestra
+páginas visitadas	visited pages	páginas visitadas	pages visitées	besuchte Seiten	pagine visitate
+pacotes de Python	Python packages	paquetes de Python	paquets Python	Python-Pakete	pacchetti Python
+pacotes de Node	Node packages	paquetes de Node	paquets Node	Node-Pakete	pacchetti Node
+instaladores	installers	instaladores	installateurs	Installationsdateien	installer
+bibliotecas	libraries	bibliotecas	bibliothèques	Bibliotheken	librerie
+aberto	open	abierto	ouvert	offen	aperto
+{} está em uso e ficou como estava.	{} is in use and was left as it was.	{} está en uso y quedó como estaba.	{} est utilisé et n’a pas changé.	{} wird benutzt und blieb unverändert.	{} è in uso ed è rimasto com’era.
+Uma parte do cache de {} não saiu.	Part of the {} cache could not be removed.	Parte de la caché de {} no se borró.	Une partie du cache de {} est restée.	Ein Teil des Caches von {} blieb.	Parte della cache di {} è rimasta.
+Lixeira de teste: o Finder não foi chamado.	Test Trash: Finder was not called.	Papelera de prueba: no se llamó al Finder.	Corbeille de test : Finder non appelé.	Test-Papierkorb: Finder nicht aufgerufen.	Cestino di prova: Finder non chiamato.
+Falta permitir o Finder em Ajustes, Automação.	Allow Finder in Settings, Automation.	Falta permitir el Finder en Ajustes, Automatización.	Autorisez le Finder dans Réglages, Automatisation.	Finder in Einstellungen, Automation erlauben.	Consenti il Finder in Impostazioni, Automazione.
+O Finder não esvaziou a Lixeira.	Finder did not empty the Trash.	El Finder no vació la Papelera.	Le Finder n’a pas vidé la Corbeille.	Der Finder hat den Papierkorb nicht geleert.	Il Finder non ha svuotato il Cestino.
+Sem permissão para ver {}. Libere em Ajustes, Privacidade.	No access to {}. Allow it in Settings, Privacy.	Sin permiso para ver {}. Actívalo en Ajustes, Privacidad.	Pas d’accès à {}. Autorisez-le dans Réglages.	Kein Zugriff auf {}. In Einstellungen erlauben.	Nessun accesso a {}. Consentilo in Impostazioni.
+Documentos	Documents	Documentos	Documents	Dokumente	Documenti
+a Mesa	the Desktop	el Escritorio	Bureau	Schreibtisch	Scrivania
+Downloads	Downloads	Descargas	Téléchargements	Downloads	Download
+Filmes	Movies	Películas	Vidéos	Filme	Filmati
+uma pasta	a folder	una carpeta	un dossier	einen Ordner	una cartella
+há {}	{} old	hace {}	{}	{}	{} fa
+{} está em uso e ficou no lugar.	{} is in use and stayed in place.	{} está en uso y se quedó en su sitio.	{} est utilisé et reste en place.	{} wird benutzt und blieb liegen.	{} è in uso ed è rimasto al suo posto.
+{} mudou de lugar; não mexi.	{} has moved; left untouched.	{} cambió de sitio; no lo toqué.	{} a été déplacé ; rien touché.	{} wurde bewegt; nicht angefasst.	{} si è spostato; non toccato.
+O macOS não deixou mover {}.	macOS did not allow moving {}.	macOS no dejó mover {}.	macOS a refusé de déplacer {}.	macOS ließ {} nicht verschieben.	macOS non ha permesso di spostare {}.
+Procurar atualizações…	Check for updates…	Buscar actualizaciones…	Rechercher des mises à jour…	Nach Updates suchen…	Cerca aggiornamenti…
+Procurar sozinho todo dia	Check automatically every day	Buscar cada día automáticamente	Rechercher chaque jour	Täglich automatisch suchen	Cerca ogni giorno da solo
+Atualizar para {}…	Update to {}…	Actualizar a {}…	Mettre à jour vers {}…	Auf {} aktualisieren…	Aggiorna a {}…
+Sobre o Respiro	About Respiro	Acerca de Respiro	À propos de Respiro	Über Respiro	Informazioni su Respiro
+O Respiro está atualizado	Respiro is up to date	Respiro está actualizado	Respiro est à jour	Respiro ist aktuell	Respiro è aggiornato
+A versão {} é a mais nova.	Version {} is the latest.	La versión {} es la más reciente.	La version {} est la plus récente.	Version {} ist die neueste.	La versione {} è la più recente.
+Há uma versão nova do Respiro	A new version of Respiro is available	Hay una versión nueva de Respiro	Une nouvelle version de Respiro existe	Es gibt eine neue Respiro-Version	C’è una nuova versione di Respiro
+Você tem a {} e já saiu a {}. O Respiro baixa, confere a assinatura e abre de novo sozinho.	You have {} and {} is out. Respiro downloads it, checks the signature and reopens by itself.	Tienes la {} y ya salió la {}. Respiro la descarga, comprueba la firma y se abre de nuevo solo.	Vous avez la {} et la {} est sortie. Respiro la télécharge, vérifie la signature et se rouvre seul.	Du hast {}, und {} ist da. Respiro lädt sie, prüft die Signatur und öffnet sich selbst wieder.	Hai la {} ed è uscita la {}. Respiro la scarica, controlla la firma e si riapre da solo.
+Atualizar agora	Update now	Actualizar ahora	Mettre à jour	Jetzt aktualisieren	Aggiorna ora
+Depois	Later	Más tarde	Plus tard	Später	Più tardi
+Ver novidades	What’s new	Ver novedades	Nouveautés	Neuigkeiten	Novità
+Não deu para procurar atualizações	Could not check for updates	No se pudo buscar actualizaciones	Impossible de rechercher les mises à jour	Suche nach Updates fehlgeschlagen	Impossibile cercare aggiornamenti
+Confira a internet e tente de novo daqui a pouco.	Check your connection and try again in a moment.	Revisa la conexión y prueba de nuevo en un momento.	Vérifiez la connexion et réessayez dans un instant.	Verbindung prüfen und gleich noch einmal versuchen.	Controlla la connessione e riprova tra poco.
+Não deu para atualizar	Could not update	No se pudo actualizar	Mise à jour impossible	Update fehlgeschlagen	Aggiornamento non riuscito
+O download não terminou. Nada foi trocado.	The download did not finish. Nothing was changed.	La descarga no terminó. No se cambió nada.	Le téléchargement a échoué. Rien n’a changé.	Der Download brach ab. Nichts wurde geändert.	Il download non è finito. Nulla è cambiato.
+O pacote não tem a mesma assinatura deste Respiro. Nada foi trocado.	The package is not signed like this Respiro. Nothing was changed.	El paquete no tiene la misma firma que este Respiro. No se cambió nada.	Le paquet n’a pas la même signature que ce Respiro. Rien n’a changé.	Das Paket ist anders signiert als dieses Respiro. Nichts wurde geändert.	Il pacchetto non ha la stessa firma di questo Respiro. Nulla è cambiato.
+Para se atualizar, o Respiro precisa estar na pasta Aplicativos.	To update itself, Respiro must be in the Applications folder.	Para actualizarse, Respiro debe estar en la carpeta Aplicaciones.	Pour se mettre à jour, Respiro doit être dans le dossier Applications.	Für Updates muss Respiro im Ordner Programme liegen.	Per aggiornarsi, Respiro deve stare nella cartella Applicazioni.
+O macOS não deixou trocar o app. Nada foi trocado.	macOS did not allow replacing the app. Nothing was changed.	macOS no dejó reemplazar la app. No se cambió nada.	macOS a refusé de remplacer l’app. Rien n’a changé.	macOS ließ die App nicht ersetzen. Nichts wurde geändert.	macOS non ha permesso di sostituire l’app. Nulla è cambiato.
+Baixar pela página	Download from the page	Descargar desde la página	Télécharger depuis la page	Von der Seite laden	Scarica dalla pagina
+Fechar	Close	Cerrar	Fermer	Schließen	Chiudi
+Respiro {} disponível	Respiro {} is available	Respiro {} disponible	Respiro {} est disponible	Respiro {} ist verfügbar	Respiro {} disponibile
+Clique para ver e atualizar.	Click to see it and update.	Haz clic para verla y actualizar.	Cliquez pour voir et mettre à jour.	Klicken zum Ansehen und Aktualisieren.	Fai clic per vedere e aggiornare.
+Respiro atualizado	Respiro updated	Respiro actualizado	Respiro mis à jour	Respiro aktualisiert	Respiro aggiornato
+Agora na versão {}.	Now on version {}.	Ahora en la versión {}.	Maintenant en version {}.	Jetzt in Version {}.	Ora alla versione {}.

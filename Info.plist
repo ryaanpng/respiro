@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleName</key><string>Respiro</string>
+	<key>CFBundleDisplayName</key><string>Respiro</string>
+	<key>CFBundleIdentifier</key><string>io.github.ryaanpng.respiro</string>
+	<key>CFBundleExecutable</key><string>Respiro</string>
+	<key>CFBundleIconFile</key><string>Respiro</string>
+	<key>LSApplicationCategoryType</key><string>public.app-category.utilities</string>
+	<key>CFBundlePackageType</key><string>APPL</string>
+	<!-- montar.sh põe aqui a versão que está no Cargo.toml -->
+	<key>CFBundleShortVersionString</key><string>0</string>
+	<key>CFBundleVersion</key><string>0</string>
+	<key>CFBundleDevelopmentRegion</key><string>en</string>
+	<key>LSMinimumSystemVersion</key><string>26.0</string>
+	<key>LSUIElement</key><true/>
+	<key>NSHighResolutionCapable</key><true/>
+	<key>LSEnvironment</key><dict><key>MallocSpaceEfficient</key><string>1</string></dict>
+	<key>NSHumanReadableCopyright</key><string>MIT License</string>
+	<key>NSAppleEventsUsageDescription</key><string>Respiro asks Finder to empty the Trash when you tell it to.</string>
+</dict>
+</plist>
