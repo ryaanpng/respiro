@@ -151,7 +151,9 @@ fn trocar(nova: &Path, aqui: &Path, anterior: &Path) -> std::io::Result<()> {
 
 /// Espera este processo sair e abre o app que ficou no lugar.
 pub fn abrir_de_novo() {
-    let espera = "while /bin/kill -0 \"$1\" 2>/dev/null; do /bin/sleep 0.2; done; exec /usr/bin/open \"$2\"";
+    // Logo que o processo acaba, o macOS às vezes ainda o dá como aberto e recusa o pedido (erro -600).
+    let espera = "while /bin/kill -0 \"$1\" 2>/dev/null; do /bin/sleep 0.2; done; \
+        for n in 1 2 3 4 5 6 7 8 9 10; do /usr/bin/open \"$2\" 2>/dev/null && exit; /bin/sleep 0.5; done";
     let app = NSBundle::mainBundle().bundlePath().to_string();
     let _ = Command::new("/bin/sh").args(["-c", espera, "respiro", &std::process::id().to_string(), &app]).spawn();
 }
