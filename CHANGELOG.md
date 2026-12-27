@@ -2,7 +2,7 @@
 
 Versions are release dates. A second release on the same day gets `-2`.
 
-## Next
+## v2026.12.27-2
 
 - Fixed: after installing an update, Respiro sometimes did not open again by itself.
 

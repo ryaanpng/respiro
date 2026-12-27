@@ -1,6 +1,6 @@
 [package]
 name = "respiro"
-version = "2026.12.27"
+version = "2026.12.27-2"
 edition = "2024"
 description = "A light Mac monitor for the menu bar"
 license = "MIT"

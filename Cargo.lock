@@ -188,7 +188,7 @@ dependencies = [
 
 [[package]]
 name = "respiro"
-version = "2026.12.27"
+version = "2026.12.27-2"
 dependencies = [
  "block2",
  "libc",
